@@ -1,0 +1,19 @@
+{
+  "stages": ["reading", "understanding", "prediction", "evaluating_choices", "pacing"],
+  "causes": [
+    {"id": "HALF_RIGHT", "label": "Half-right answer", "stage": "evaluating_choices", "sections": ["lr", "rc"], "description": "Picked a choice where one clause fits and one disqualifying modifier fails."},
+    {"id": "TERM_SCOPE_SHIFT", "label": "Term or scope shift", "stage": "reading", "sections": ["lr", "rc"], "description": "Missed a shift in subject, group, time frame, or qualifier between stimulus and answer."},
+    {"id": "SURFACE_MATCH", "label": "Surface keyword match", "stage": "evaluating_choices", "sections": ["lr", "rc"], "description": "Matched familiar topic words instead of the underlying logical relationship."},
+    {"id": "MISSED_GAP", "label": "Missed the argument gap", "stage": "prediction", "sections": ["lr"], "description": "Understood the premises but did not pin down the unstated link before reading choices."},
+    {"id": "COND_REVERSAL", "label": "Conditional reversal", "stage": "understanding", "sections": ["lr"], "description": "Treated necessary as sufficient or vice versa; missed contrapositive or direction."},
+    {"id": "QUANT_STRENGTH", "label": "Quantifier or strength error", "stage": "evaluating_choices", "sections": ["lr", "rc"], "description": "Ignored some/most/all or chose wording too extreme or too weak for the stem."},
+    {"id": "CAUSAL", "label": "Causal reasoning slip", "stage": "understanding", "sections": ["lr"], "description": "Mishandled alternative cause, reverse causation, or correlation versus causation."},
+    {"id": "WRONG_TARGET", "label": "Attacked the wrong target", "stage": "evaluating_choices", "sections": ["lr"], "description": "Chose an answer bearing on background context rather than the conclusion's core link."},
+    {"id": "ABSTRACT_MISMAP", "label": "Abstract wording mismap", "stage": "evaluating_choices", "sections": ["lr", "rc"], "description": "Failed to map abstract description of a flaw, method, or structure onto the concrete text."},
+    {"id": "UNSUPPORTED_INFERENCE", "label": "Unsupported inference", "stage": "evaluating_choices", "sections": ["rc", "lr"], "description": "Went beyond the text to something plausible in the real world but not proven."},
+    {"id": "DISTORTED_DETAIL", "label": "Distorted passage detail", "stage": "reading", "sections": ["rc"], "description": "Answered from imprecise memory instead of verifying the exact sentence in the passage."},
+    {"id": "WRONG_VIEWPOINT", "label": "Wrong viewpoint attributed", "stage": "understanding", "sections": ["rc"], "description": "Confused the author's position with critics' or another group's position."},
+    {"id": "POLARITY", "label": "Reversed stem polarity", "stage": "reading", "sections": ["lr", "rc"], "description": "Strengthened when asked to weaken, or mishandled EXCEPT / LEAST."},
+    {"id": "RUSHED", "label": "Rushed under clock", "stage": "pacing", "sections": ["lr", "rc"], "description": "Committed too quickly or ran out of time before testing remaining contenders."}
+  ]
+}

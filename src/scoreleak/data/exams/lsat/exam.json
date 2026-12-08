@@ -1,0 +1,45 @@
+{
+  "id": "lsat",
+  "name": "LSAT",
+  "full_name": "Law School Admission Test",
+  "scale": {
+    "min": 120,
+    "max": 180,
+    "unit": "scaled score",
+    "scored_questions": 77
+  },
+  "sections": [
+    {
+      "id": "lr",
+      "name": "Logical Reasoning",
+      "short": "LR",
+      "scored_sections": 2,
+      "questions_per_section": 25,
+      "scored_questions_per_test": 50,
+      "minutes": 35,
+      "seconds_per_question": 84
+    },
+    {
+      "id": "rc",
+      "name": "Reading Comprehension",
+      "short": "RC",
+      "scored_sections": 1,
+      "questions_per_section": 27,
+      "scored_questions_per_test": 27,
+      "minutes": 35,
+      "seconds_per_question": 78
+    }
+  ],
+  "test_day_timer": [
+    {"kind": "section", "label": "Section 1 (LR / RC)", "minutes": 35},
+    {"kind": "pause", "label": "Transition", "minutes": 1},
+    {"kind": "section", "label": "Section 2 (LR / RC)", "minutes": 35},
+    {"kind": "break", "label": "Intermission", "minutes": 10},
+    {"kind": "section", "label": "Section 3 (LR / RC)", "minutes": 35},
+    {"kind": "pause", "label": "Transition", "minutes": 1},
+    {"kind": "section", "label": "Section 4 (Variable / Scored)", "minutes": 35}
+  ],
+  "difficulty_levels": [1, 2, 3, 4],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 20
+}

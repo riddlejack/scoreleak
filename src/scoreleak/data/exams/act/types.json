@@ -1,0 +1,15 @@
+{
+  "types": [
+    {"id": "english.conventions", "section": "english", "name": "Conventions of Standard English", "test_weight": 26.0},
+    {"id": "english.production", "section": "english", "name": "Production of Writing & Rhetoric", "test_weight": 16.0},
+    {"id": "english.knowledge_language", "section": "english", "name": "Knowledge of Language & Concision", "test_weight": 8.0},
+    {"id": "math.algebra_functions", "section": "math", "name": "Algebra & Functions", "test_weight": 18.0},
+    {"id": "math.geometry", "section": "math", "name": "Geometry & Trig", "test_weight": 12.0},
+    {"id": "math.stats_number", "section": "math", "name": "Number, Quantity & Statistics", "test_weight": 15.0},
+    {"id": "reading.key_ideas", "section": "reading", "name": "Key Ideas & Details", "test_weight": 19.0},
+    {"id": "reading.craft_integration", "section": "reading", "name": "Craft, Structure & Integration", "test_weight": 17.0},
+    {"id": "science.data_rep", "section": "science", "name": "Data Representation", "test_weight": 14.0},
+    {"id": "science.research_summaries", "section": "science", "name": "Research Summaries & Experiments", "test_weight": 18.0},
+    {"id": "science.conflicting_viewpoints", "section": "science", "name": "Conflicting Viewpoints", "test_weight": 8.0}
+  ]
+}

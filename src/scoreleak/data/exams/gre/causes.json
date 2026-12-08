@@ -1,0 +1,15 @@
+{
+  "stages": ["reading", "understanding", "setup", "working", "evaluating_choices", "pacing"],
+  "causes": [
+    {"id": "CONSTRAINT_MISSED", "label": "Missed a constraint or domain", "stage": "reading", "sections": ["quant"], "description": "Overlooked integer, positive/negative, distinct, or nonzero restriction."},
+    {"id": "QC_CASE_MISSED", "label": "Missed edge case in QC", "stage": "working", "sections": ["quant"], "description": "Tested only positive integers and missed 0, negatives, or fractions in Quantitative Comparison."},
+    {"id": "SETUP_TRANSLATION", "label": "Word-to-equation translation error", "stage": "setup", "sections": ["quant"], "description": "Inverted a ratio, percent change base, or rate relationship during setup."},
+    {"id": "ARITHMETIC_SLIP", "label": "Execution or sign slip", "stage": "working", "sections": ["quant"], "description": "Correct setup derailed by algebra sign, fraction, or arithmetic error."},
+    {"id": "CONCEPT_GAP", "label": "Formula or property gap", "stage": "setup", "sections": ["quant"], "description": "Did not recall or misapplied a core theorem, combinatorics rule, or property."},
+    {"id": "WRONG_TARGET_Q", "label": "Solved for wrong quantity", "stage": "reading", "sections": ["quant"], "description": "Found x when the prompt asked for 2x, remainder, or total."},
+    {"id": "VOCAB_GAP", "label": "Vocabulary gap or false synonym", "stage": "understanding", "sections": ["verbal"], "description": "Unknown word or paired non-equivalent words in Sentence Equivalence."},
+    {"id": "CONTRAST_PIVOT", "label": "Missed sentence pivot or logic", "stage": "reading", "sections": ["verbal"], "description": "Misread a contrast/support trigger word in Text Completion or Sentence Equivalence."},
+    {"id": "UNSUPPORTED_RC", "label": "Unsupported RC inference", "stage": "evaluating_choices", "sections": ["verbal"], "description": "Selected a plausible outside claim not anchored in the passage."},
+    {"id": "RUSHED", "label": "Rushed under clock", "stage": "pacing", "sections": ["quant", "verbal"], "description": "Time pressure forced a guess or skipped a quick sanity check."}
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "sat",
+  "name": "SAT",
+  "full_name": "Digital SAT",
+  "scale": {
+    "min": 400,
+    "max": 1600,
+    "unit": "total scaled score (200-800 per section)",
+    "scored_questions": 98
+  },
+  "sections": [
+    {
+      "id": "rw",
+      "name": "Reading and Writing",
+      "short": "R&W",
+      "scored_sections": 2,
+      "questions_per_section": 27,
+      "scored_questions_per_test": 54,
+      "minutes": 64,
+      "seconds_per_question": 71
+    },
+    {
+      "id": "math",
+      "name": "Math",
+      "short": "Math",
+      "scored_sections": 2,
+      "questions_per_section": 22,
+      "scored_questions_per_test": 44,
+      "minutes": 70,
+      "seconds_per_question": 95
+    }
+  ],
+  "test_day_timer": [
+    {"kind": "section", "label": "Reading & Writing Module 1 (27 Q)", "minutes": 32},
+    {"kind": "section", "label": "Reading & Writing Module 2 (27 Q)", "minutes": 32},
+    {"kind": "break", "label": "Intermission", "minutes": 10},
+    {"kind": "section", "label": "Math Module 1 (22 Q)", "minutes": 35},
+    {"kind": "section", "label": "Math Module 2 (22 Q)", "minutes": 35}
+  ],
+  "difficulty_levels": [1, 2, 3, 4],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 20
+}

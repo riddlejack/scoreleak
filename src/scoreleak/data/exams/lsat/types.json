@@ -1,0 +1,21 @@
+{
+  "types": [
+    {"id": "lr.weaken", "section": "lr", "name": "Weaken", "test_weight": 6.5},
+    {"id": "lr.strengthen", "section": "lr", "name": "Strengthen", "test_weight": 5.5},
+    {"id": "lr.flaw", "section": "lr", "name": "Flaw", "test_weight": 7.5},
+    {"id": "lr.necessary_assumption", "section": "lr", "name": "Necessary Assumption", "test_weight": 5.0},
+    {"id": "lr.sufficient_assumption", "section": "lr", "name": "Sufficient Assumption", "test_weight": 3.0},
+    {"id": "lr.must_be_true", "section": "lr", "name": "Must Be True / Inference", "test_weight": 6.0},
+    {"id": "lr.method_role", "section": "lr", "name": "Method & Role", "test_weight": 4.0},
+    {"id": "lr.parallel", "section": "lr", "name": "Parallel / Match the Flaw", "test_weight": 3.5},
+    {"id": "lr.main_conclusion", "section": "lr", "name": "Main Conclusion", "test_weight": 3.0},
+    {"id": "lr.principle", "section": "lr", "name": "Principle", "test_weight": 3.5},
+    {"id": "lr.resolve_paradox", "section": "lr", "name": "Resolve / Explain", "test_weight": 2.5},
+    {"id": "rc.main_point", "section": "rc", "name": "Main Point / Primary Purpose", "test_weight": 4.5},
+    {"id": "rc.inference", "section": "rc", "name": "Passage Inference", "test_weight": 8.0},
+    {"id": "rc.detail", "section": "rc", "name": "Detail / Must Be True", "test_weight": 5.5},
+    {"id": "rc.author_attitude", "section": "rc", "name": "Author Attitude / Viewpoint", "test_weight": 4.0},
+    {"id": "rc.function_structure", "section": "rc", "name": "Function & Organization", "test_weight": 3.0},
+    {"id": "rc.comparative", "section": "rc", "name": "Comparative Relationship", "test_weight": 2.0}
+  ]
+}

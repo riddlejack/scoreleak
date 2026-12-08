@@ -1,0 +1,13 @@
+{
+  "stages": ["reading", "understanding", "setup", "working", "evaluating_choices", "pacing"],
+  "causes": [
+    {"id": "PUNCTUATION_CLAUSE", "label": "Punctuation or clause rule", "stage": "understanding", "sections": ["english"], "description": "Missed comma splice, semicolon, colon, or nonessential clause boundary."},
+    {"id": "CONCISION_REDUNDANCY", "label": "Wordiness or relevance miss", "stage": "evaluating_choices", "sections": ["english"], "description": "Kept redundant phrasing or ignored the prompt's specific rhetorical goal."},
+    {"id": "MATH_SETUP", "label": "Formula or setup gap", "stage": "setup", "sections": ["math"], "description": "Misapplied geometry/trig identity, matrix, probability, or algebra setup."},
+    {"id": "MATH_SLIP", "label": "Arithmetic or sign slip", "stage": "working", "sections": ["math"], "description": "Dropped negative, unit conversion, or answered for wrong variable."},
+    {"id": "READING_MEMORY", "label": "Answered from memory without lookup", "stage": "reading", "sections": ["reading"], "description": "Picked a distorted detail instead of verifying the line in the passage."},
+    {"id": "GRAPH_AXIS", "label": "Misread axis, table, or variable", "stage": "reading", "sections": ["science"], "description": "Read the wrong column, unit, legend, or experiment trial on a figure."},
+    {"id": "CONTROL_VARIABLE", "label": "Experiment design / variable confusion", "stage": "understanding", "sections": ["science"], "description": "Confused independent vs dependent variable or control condition."},
+    {"id": "RUSHED", "label": "Rushed under clock", "stage": "pacing", "sections": ["english", "math", "reading", "science"], "description": "Fell behind section pace and guessed on late questions."}
+  ]
+}

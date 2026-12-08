@@ -1,0 +1,13 @@
+{
+  "stages": ["reading", "understanding", "setup", "working", "evaluating_choices", "pacing"],
+  "causes": [
+    {"id": "GRAMMAR_BOUNDARY", "label": "Clause boundary or punctuation rule", "stage": "understanding", "sections": ["rw"], "description": "Missed independent/dependent clause join, modifier placement, or subject-verb agreement."},
+    {"id": "TRANSITION_LOGIC", "label": "Misread transition relationship", "stage": "reading", "sections": ["rw"], "description": "Picked a contrast, cause, or continuation transition that did not match the two sentences."},
+    {"id": "EVIDENCE_SCOPE", "label": "Answer goes beyond text or graph", "stage": "evaluating_choices", "sections": ["rw"], "description": "Chose an inference or claim not directly supported by the short passage or table."},
+    {"id": "WORD_CONTEXT", "label": "Vocab connotation mismatch", "stage": "understanding", "sections": ["rw"], "description": "Chose a word with the wrong register or logical fit in context."},
+    {"id": "WRONG_TARGET_M", "label": "Solved for wrong expression", "stage": "reading", "sections": ["math"], "description": "Solved for x instead of 3x + 1, positive root, or requested unit."},
+    {"id": "ALGEBRA_SIGN", "label": "Sign or distribution slip", "stage": "working", "sections": ["math"], "description": "Dropped a negative sign, squared a binomial wrongly, or misentered a graphing step."},
+    {"id": "CONCEPT_GAP", "label": "Math concept or formula gap", "stage": "setup", "sections": ["math"], "description": "Did not know or misapplied discriminant, circle equation, trig identity, or stats rule."},
+    {"id": "RUSHED", "label": "Rushed end of Module 2", "stage": "pacing", "sections": ["rw", "math"], "description": "Lost pacing on earlier questions and guessed on the final items."}
+  ]
+}

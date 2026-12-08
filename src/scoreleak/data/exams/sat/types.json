@@ -1,0 +1,12 @@
+{
+  "types": [
+    {"id": "rw.craft_structure", "section": "rw", "name": "Craft & Structure (Words in Context / Purpose)", "test_weight": 15.0},
+    {"id": "rw.information_ideas", "section": "rw", "name": "Information & Ideas (Evidence / Inference)", "test_weight": 14.0},
+    {"id": "rw.conventions", "section": "rw", "name": "Standard English Conventions", "test_weight": 14.0},
+    {"id": "rw.expression", "section": "rw", "name": "Expression of Ideas (Transitions / Synthesis)", "test_weight": 11.0},
+    {"id": "math.algebra", "section": "math", "name": "Algebra", "test_weight": 15.0},
+    {"id": "math.advanced_math", "section": "math", "name": "Advanced Math (Quadratics / Functions)", "test_weight": 15.0},
+    {"id": "math.problem_solving_data", "section": "math", "name": "Problem-Solving & Data Analysis", "test_weight": 7.0},
+    {"id": "math.geometry_trig", "section": "math", "name": "Geometry & Trigonometry", "test_weight": 7.0}
+  ]
+}

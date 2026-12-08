@@ -1,0 +1,43 @@
+{
+  "id": "gre",
+  "name": "GRE",
+  "full_name": "Graduate Record Examinations (General Test)",
+  "scale": {
+    "min": 260,
+    "max": 340,
+    "unit": "combined scaled score (130-170 per section)",
+    "scored_questions": 54
+  },
+  "sections": [
+    {
+      "id": "quant",
+      "name": "Quantitative Reasoning",
+      "short": "Quant",
+      "scored_sections": 2,
+      "questions_per_section": 13.5,
+      "scored_questions_per_test": 27,
+      "minutes": 47,
+      "seconds_per_question": 104
+    },
+    {
+      "id": "verbal",
+      "name": "Verbal Reasoning",
+      "short": "Verbal",
+      "scored_sections": 2,
+      "questions_per_section": 13.5,
+      "scored_questions_per_test": 27,
+      "minutes": 41,
+      "seconds_per_question": 91
+    }
+  ],
+  "test_day_timer": [
+    {"kind": "section", "label": "Analytical Writing (Issue)", "minutes": 30},
+    {"kind": "section", "label": "Verbal Section 1 (12 Q)", "minutes": 18},
+    {"kind": "section", "label": "Quant Section 1 (12 Q)", "minutes": 21},
+    {"kind": "section", "label": "Verbal Section 2 (15 Q)", "minutes": 23},
+    {"kind": "section", "label": "Quant Section 2 (15 Q)", "minutes": 26}
+  ],
+  "difficulty_levels": [1, 2, 3, 4],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 20
+}

@@ -1,0 +1,13 @@
+{
+  "types": [
+    {"id": "quant.arithmetic", "section": "quant", "name": "Arithmetic & Number Properties", "test_weight": 7.5},
+    {"id": "quant.algebra", "section": "quant", "name": "Algebra & Inequalities", "test_weight": 7.0},
+    {"id": "quant.geometry", "section": "quant", "name": "Geometry & Coordinate Plane", "test_weight": 4.5},
+    {"id": "quant.data_analysis", "section": "quant", "name": "Data Analysis & Probability", "test_weight": 5.5},
+    {"id": "quant.word_problems", "section": "quant", "name": "Word Problems & Rates", "test_weight": 2.5},
+    {"id": "verbal.rc", "section": "verbal", "name": "Reading Comprehension", "test_weight": 13.0},
+    {"id": "verbal.tc_single", "section": "verbal", "name": "Text Completion (1-Blank)", "test_weight": 3.1},
+    {"id": "verbal.tc_multi", "section": "verbal", "name": "Text Completion (2/3-Blank)", "test_weight": 5.5},
+    {"id": "verbal.se", "section": "verbal", "name": "Sentence Equivalence", "test_weight": 5.4}
+  ]
+}

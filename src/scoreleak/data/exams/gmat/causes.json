@@ -1,0 +1,14 @@
+{
+  "stages": ["reading", "understanding", "setup", "working", "evaluating_choices", "pacing"],
+  "causes": [
+    {"id": "DS_CARRYOVER", "label": "Data Sufficiency statement carryover", "stage": "working", "sections": ["di"], "description": "Carried information from Statement 1 into Statement 2 evaluation."},
+    {"id": "DS_SUFFICIENCY_NO", "label": "Confused 'No' with insufficient", "stage": "understanding", "sections": ["di"], "description": "Treated a definitive 'No' answer to a yes/no DS prompt as insufficient."},
+    {"id": "MULTIPART_COUPLE", "label": "Missed coupling in two-part/MSR", "stage": "working", "sections": ["di"], "description": "Solved one column or tab accurately but failed to check joint constraints across parts."},
+    {"id": "CONSTRAINT_MISSED", "label": "Missed domain or stem constraint", "stage": "reading", "sections": ["quant", "di"], "description": "Overlooked integer, positive, distinct, or unit conversion requirement."},
+    {"id": "SETUP_TRANSLATION", "label": "Equation or table setup error", "stage": "setup", "sections": ["quant", "di"], "description": "Misstated the algebraic model, weighted average, or chart scale."},
+    {"id": "ARITHMETIC_SLIP", "label": "Calculation or sign slip", "stage": "working", "sections": ["quant", "di"], "description": "Correct approach lost to an avoidable arithmetic or algebra error."},
+    {"id": "CR_SCOPE_SHIFT", "label": "CR scope or conclusion shift", "stage": "evaluating_choices", "sections": ["verbal"], "description": "Picked a distractor outside the argument's conclusion or comparison."},
+    {"id": "RC_DISTORTION", "label": "RC detail or tone distortion", "stage": "reading", "sections": ["verbal"], "description": "Answered from memory or missed a qualifying modifier in the passage."},
+    {"id": "TIME_SINK", "label": "Sunk-cost time trap", "stage": "pacing", "sections": ["quant", "verbal", "di"], "description": "Spent 3+ minutes on one adaptive item and rushed the end of the section."}
+  ]
+}

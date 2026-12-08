@@ -1,0 +1,63 @@
+{
+  "id": "act",
+  "name": "ACT",
+  "full_name": "ACT (Enhanced Core + Optional Science)",
+  "scale": {
+    "min": 1,
+    "max": 36,
+    "unit": "composite scaled score (1-36 per section)",
+    "scored_questions": 131
+  },
+  "sections": [
+    {
+      "id": "english",
+      "name": "English",
+      "short": "English",
+      "scored_sections": 1,
+      "questions_per_section": 50,
+      "scored_questions_per_test": 50,
+      "minutes": 35,
+      "seconds_per_question": 42
+    },
+    {
+      "id": "math",
+      "name": "Math",
+      "short": "Math",
+      "scored_sections": 1,
+      "questions_per_section": 45,
+      "scored_questions_per_test": 45,
+      "minutes": 50,
+      "seconds_per_question": 67
+    },
+    {
+      "id": "reading",
+      "name": "Reading",
+      "short": "Reading",
+      "scored_sections": 1,
+      "questions_per_section": 36,
+      "scored_questions_per_test": 36,
+      "minutes": 40,
+      "seconds_per_question": 67
+    },
+    {
+      "id": "science",
+      "name": "Science (Optional)",
+      "short": "Science",
+      "scored_sections": 1,
+      "questions_per_section": 40,
+      "scored_questions_per_test": 40,
+      "minutes": 40,
+      "seconds_per_question": 60
+    }
+  ],
+  "test_day_timer": [
+    {"kind": "section", "label": "English (50 Q)", "minutes": 35},
+    {"kind": "section", "label": "Math (45 Q)", "minutes": 50},
+    {"kind": "break", "label": "Intermission", "minutes": 10},
+    {"kind": "section", "label": "Reading (36 Q)", "minutes": 40},
+    {"kind": "section", "label": "Science - Optional (40 Q)", "minutes": 40}
+  ],
+  "difficulty_levels": [1, 2, 3, 4],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 20
+}

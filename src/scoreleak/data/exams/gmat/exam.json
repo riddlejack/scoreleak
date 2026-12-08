@@ -1,0 +1,52 @@
+{
+  "id": "gmat",
+  "name": "GMAT",
+  "full_name": "GMAT Focus Edition",
+  "scale": {
+    "min": 205,
+    "max": 805,
+    "unit": "total scaled score (60-90 per section)",
+    "scored_questions": 64
+  },
+  "sections": [
+    {
+      "id": "quant",
+      "name": "Quantitative Reasoning",
+      "short": "Quant",
+      "scored_sections": 1,
+      "questions_per_section": 21,
+      "scored_questions_per_test": 21,
+      "minutes": 45,
+      "seconds_per_question": 129
+    },
+    {
+      "id": "verbal",
+      "name": "Verbal Reasoning",
+      "short": "Verbal",
+      "scored_sections": 1,
+      "questions_per_section": 23,
+      "scored_questions_per_test": 23,
+      "minutes": 45,
+      "seconds_per_question": 117
+    },
+    {
+      "id": "di",
+      "name": "Data Insights",
+      "short": "DI",
+      "scored_sections": 1,
+      "questions_per_section": 20,
+      "scored_questions_per_test": 20,
+      "minutes": 45,
+      "seconds_per_question": 135
+    }
+  ],
+  "test_day_timer": [
+    {"kind": "section", "label": "Section 1 (Quant / Verbal / DI)", "minutes": 45},
+    {"kind": "break", "label": "Optional Break", "minutes": 10},
+    {"kind": "section", "label": "Section 2 (Quant / Verbal / DI)", "minutes": 45},
+    {"kind": "section", "label": "Section 3 (Quant / Verbal / DI)", "minutes": 45}
+  ],
+  "difficulty_levels": [1, 2, 3, 4],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 20
+}
