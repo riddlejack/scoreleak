@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ScoreLeak — Exam Error Coach</title>
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="side" aria-label="Primary navigation">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">ScoreLeak</span>
+      </div>
+      <div class="exam-pill" id="side-exam">—</div>
+      <nav class="nav-list" id="side-nav">
+        <button class="nav-btn is-active" data-tab="today" type="button">Today</button>
+        <button class="nav-btn" data-tab="practice" type="button">Practice</button>
+        <button class="nav-btn" data-tab="analytics" type="button">Analytics</button>
+        <button class="nav-btn" data-tab="connect" type="button">Connect</button>
+      </nav>
+      <div class="side-meta" id="side-meta"></div>
+      <div class="side-foot">
+        <button class="quiet-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">Dark theme</button>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="sample-bar" id="sample-bar" hidden>
+        <span class="sample-text"><strong>Sample student</strong> — synthetic data, zero personal records.</span>
+        <div class="sample-actions" id="sample-switch">
+          <button class="seg-btn" data-demo="lsat" type="button">LSAT sample</button>
+          <button class="seg-btn" data-demo="gre" type="button">GRE sample</button>
+        </div>
+      </header>
+
+      <header class="mobile-head">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">ScoreLeak</span>
+          <span class="mobile-exam" id="mobile-exam"></span>
+        </div>
+        <button class="quiet-btn" id="theme-toggle-mobile" type="button">Dark</button>
+      </header>
+
+      <main class="page" id="view" tabindex="-1">
+        <p class="muted">Loading record…</p>
+      </main>
+    </div>
+  </div>
+
+  <nav class="tabbar" aria-label="Mobile navigation" id="tabbar">
+    <button class="tab-btn is-active" data-tab="today" type="button">Today</button>
+    <button class="tab-btn" data-tab="practice" type="button">Practice</button>
+    <button class="tab-btn" data-tab="analytics" type="button">Analytics</button>
+    <button class="tab-btn" data-tab="connect" type="button">Connect</button>
+  </nav>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
