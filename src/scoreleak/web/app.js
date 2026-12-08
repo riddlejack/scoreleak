@@ -58,7 +58,9 @@ function toggleTheme() {
 }
 
 function setTab(tab) {
+  if (!["today", "practice", "analytics", "connect"].includes(tab)) tab = "today";
   state.tab = tab;
+  if (location.hash !== `#${tab}`) history.replaceState(null, "", `#${tab}`);
   document.querySelectorAll("[data-tab]").forEach((el) => {
     el.classList.toggle("is-active", el.dataset.tab === tab);
   });
@@ -924,7 +926,15 @@ document.addEventListener("keydown", (e) => {
   }
 });
 
-applyTheme(localStorage.getItem("scoreleak-theme") || "light");
+const params = new URLSearchParams(location.search);
+const initialTab = location.hash.replace(/^#/, "");
+if (["today", "practice", "analytics", "connect"].includes(initialTab)) {
+  state.tab = initialTab;
+  document.querySelectorAll("[data-tab]").forEach((el) => {
+    el.classList.toggle("is-active", el.dataset.tab === initialTab);
+  });
+}
+applyTheme(params.get("theme") || localStorage.getItem("scoreleak-theme") || "light");
 loadData().catch((err) => {
   document.getElementById("view").innerHTML = `<div class="notice is-err">${esc(err.message)}</div>`;
 });

@@ -84,7 +84,7 @@ def difficulty_adjusted_types(attempts: list[dict[str, Any]], pack: ExamPack) ->
             verdict = "too_few"
         elif excess >= 1.5 and z_excess >= 1.2:
             verdict = "real_leak"
-        elif obs_rate >= 0.28 and excess < 1.0:
+        elif obs_rate >= 0.28 and avg_diff >= 3.0 and excess < 1.0:
             verdict = "difficulty_mirage"
         elif excess <= -1.5 and z_excess <= -1.2:
             verdict = "strength"
