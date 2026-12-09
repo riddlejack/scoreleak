@@ -4,6 +4,8 @@
 
 Students spend months grinding questions on prep platforms without ever diagnosing *why* they miss questions or which error patterns actually cost them points on test day. ScoreLeak runs locally on your machine, ingests your practice record from whatever platform or book you study with, ranks error patterns by **misses a test**, and refuses to mark a weakness closed until you prove it on a **new, first-sight question, days later, under the clock**.
 
+![ScoreLeak's Today screen on the seeded LSAT sample student: the top-ranked leak (Weaken, 3.61 misses a test), a code-checked coach note, the day's session with each miss marked, and one miss opened to its diagnosed cause (half-right answer) and fix.](docs/screenshots/today-diagnosis.png)
+
 - **Zero runtime dependencies:** Pure Python 3.11+ standard library + SQLite. No C++ compilation, no Node build step, no paid prep-site login required to try it.
 - **Code owns the numbers, AI owns the judgment:** Accuracy, rebuilt sittings, difficulty-adjusted miss analysis, and mastery states are computed strictly in code. AI coach notes carry zero typed digits — every figure is a `{{token}}` verified and filled by code.
 - **Not a question bank:** ScoreLeak does not generate practice questions. A wrong answer key teaches the wrong habit.
@@ -32,6 +34,8 @@ Open `http://127.0.0.1:8765/`. You can switch between the seeded **LSAT** and **
 ---
 
 ## What ScoreLeak catches that prep platforms miss
+
+![Difficulty-adjusted miss analysis for the LSAT sample student: Weaken shows 9.9 more misses than its difficulty predicts (a real leak), while Parallel / Match the Flaw only looks weak because it was practiced mostly at level 4 (a difficulty mirage).](docs/screenshots/difficulty-adjusted.png)
 
 1. **Ranked by "misses a test" (with uncertainty & sample size).** Instead of vague topic percentages, every question type and error cause is ranked by how many points it leaks per full test, alongside its 95% Wilson confidence interval and sample size `n`.
 2. **Difficulty-adjusted miss analysis.** Compares your observed misses per question type against what your own accuracy at each difficulty level predicts — distinguishing a real weakness from a "difficulty mirage" where a type only looks weak because you practiced mostly level-4 questions.
